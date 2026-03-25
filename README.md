@@ -7,7 +7,7 @@ A cross-industry status tracking and intelligence engine built with React + Type
 Everything is an **item** with a **status** moving through **time** with **owners**.
 The platform detects delays, identifies risks, and suggests actions automatically.
 
-## Industries Supported
+## Industries Supported:
 
 | Industry | Use Case |
 |---|---|
